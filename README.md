@@ -7,9 +7,12 @@
 
 Hi, I'm Nethra, a third-year Computer Science (AI) student at Amrita in Coimbatore, India. What people need is often already there, buried under hundreds of messages. I build apps that find it and say what to do next.
 
-### Four you can open right now
+### Five you can open right now
 
 <p align="center">
+  <a href="https://nethra-r368.github.io/dry-run/"><picture>
+    <source media="(max-width: 600px)" srcset="img/dryrun-phone.webp">
+    <img src="img/dryrun.webp" width="100%" alt="Dry Run is a flood control room where AI agents practise first. 30 ways to cheat it, 4,290 nights, none got through. Open the app."></picture></a>
   <a href="https://nethra-r368.github.io/floodline/"><img src="img/floodline.webp" width="420" alt="FloodLine puts flood calls for help in order of urgency. 3rd of 339 at LaunchPad Hacks 2026. Open the app."></a>
   <a href="https://nethra-r368.github.io/noticed/"><img src="img/noticed.webp" width="420" alt="Noticed finds the deadlines in a class WhatsApp chat. 55 of 56 right, on notices it had never seen. Open the app."></a>
   <a href="https://nethra-r368.github.io/hour72/"><img src="img/hour72.webp" width="420" alt="Hour 72 is a three-day build plan, driven by the keyboard. One key takes any change back. Open the app."></a>
